@@ -1,9 +1,10 @@
 # LeetCode Daily DSA Solutions
 
-![Total](https://img.shields.io/badge/Total-8-blue) ![Easy](https://img.shields.io/badge/Easy-8-brightgreen) ![Medium](https://img.shields.io/badge/Medium-0-orange) ![Hard](https://img.shields.io/badge/Hard-0-red)
+![Total](https://img.shields.io/badge/Total-9-blue) ![Easy](https://img.shields.io/badge/Easy-8-brightgreen) ![Medium](https://img.shields.io/badge/Medium-1-orange) ![Hard](https://img.shields.io/badge/Hard-0-red)
 
 | # | Problem | Difficulty | Topics | Solution | Runtime |
 | --- | --- | --- | --- | --- | --- |
+| 3 | [Longest Substring Without Repeating Characters](https://leetcode.com/problems/longest-substring-without-repeating-characters/) | Medium | Hash Table, String, Sliding Window | [Python3](./Medium/Longest-Substring-Without-Repeating-Characters.py) | 0 ms |
 | 1281 | [Subtract the Product and Sum of Digits of an Integer](https://leetcode.com/problems/subtract-the-product-and-sum-of-digits-of-an-integer/) | Easy | Math | [Python3](./Easy/Subtract-The-Product-And-Sum-Of-Digits-Of-An-Integer.py) | 0 ms |
 | 1295 | [Find Numbers with Even Number of Digits](https://leetcode.com/problems/find-numbers-with-even-number-of-digits/) | Easy | Array, Math | [Python3](./Easy/Find-Numbers-With-Even-Number-Of-Digits.py) | 0 ms |
 | 1342 | [Number of Steps to Reduce a Number to Zero](https://leetcode.com/problems/number-of-steps-to-reduce-a-number-to-zero/) | Easy | Math, Bit Manipulation | [Python3](./Easy/Number-Of-Steps-To-Reduce-A-Number-To-Zero.py) | 0 ms |
